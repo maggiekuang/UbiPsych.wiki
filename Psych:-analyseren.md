@@ -13,4 +13,4 @@ Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones. El
 - Geheugen 
 
 welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
-
+- Ruimtelijke inzicht, omdat een Q Edison geen 
