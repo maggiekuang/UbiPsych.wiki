@@ -16,3 +16,6 @@
 
 ### welke aspecten ga je als team inzetten in de volgende ontwerp cyclus. Waarom wel of niet?
 - Ruimtelijke inzicht, omdat een Q Edison geen inzichten heeft.
+
+#Iteratie 2
+individueel: beschouwing op je eigen wiki
