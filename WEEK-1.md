@@ -16,6 +16,8 @@
 - Uitwijken
 - Geheugen
 
+individueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
+
 # ONTWERPEN
 
 #PROTOTYPE
