@@ -29,6 +29,7 @@ Het is van belang om te weten wat voor cognitieve functies mensen beschikken, om
 Voor een ontwerper is het dus belangrijk om in alle opzichten rekening te houden met de cognitieve functies die mensen beschikken. Hierbij hebben ontwerpers natuurlijk een doelgroep gekozen waarop ze richten en de prototype te testen bij dit doelgroep. Als een ontwerper bijvoorbeeld een UX Design moet ontwerpen voor een website, zal diegene rekening moeten houden met de meestvoorkomende gedrag en logica van een gebruiker. 
 
 **Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?**
+
  - Research fase. Om doelgroep beter te leren kennen en inzichten te verzamelen om te starten met ontwerpfase.
 - Concepting. Ideeën verzamelen om een ontwerp probleem op te lossen.
 - UX Design. in grote lijnen het concept weer te geven en allerlei functies erbij bedenken dat mogelijk is om het ontwerp probleem op te lossen. 
