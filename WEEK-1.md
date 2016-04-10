@@ -26,12 +26,15 @@ In de twee video’s werd behandeld hoe een gecontroleerd experiment in werking 
 - Edison
 
 **Resultaat**
+
 _Test 1_: Q Edison reageert langzamer tot niet als hij bij afbakening(kunststof) aankomt en functioneert stroef op een zijdeglans ondergrond.
+
 _Test 2_: Q Edison reageert als hij bij afbakening (hout) aankomt en stoot zich niet tegen afbakening aan. Daarnaast functioneert hij snel op een houten ondergrond. 
 
 ZIE TEST OP VIDEO: [EXPERIMENT Q EDISON](https://www.youtube.com/watch?v=Pkdcnmx1vCI)
 
 **Conclusie**
+
 Q Edison functioneert beter op hetzelfde materiaal, zoals houten ondergrond en afbakening dan twee verschillende materialen. Het is dus afhankelijk van de ondergrond waarop de Q Edison zich bevindt. Zoals gezien in eerste video waarbij de test is uitgevoerd met twee verschillende materialen(zijdeglans ondergrond en kunststof afbakening) en tweede video op hetzelfde materiaal(houten ondergrond en afbakening)
 
 Het was de bedoeling mijn team de experiment zouden filmen om theorie te beoefenen. Hierbij was heb ik de initiatief genomen om dit experiment te filmen en vervolgens te editen. Uiteindelijk heb ik, zoals je hierboven de video ziet, geuploadt op youtube. 
