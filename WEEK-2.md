@@ -30,7 +30,7 @@ Voor een ontwerper is het dus belangrijk om in alle opzichten rekening te houden
 
 **Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?**
 
- - Research fase. Om doelgroep beter te leren kennen en inzichten te verzamelen om te starten met ontwerpfase.
+- Research fase. Om doelgroep beter te leren kennen en inzichten te verzamelen om te starten met ontwerpfase.
 - Concepting. Ideeën verzamelen om een ontwerp probleem op te lossen.
 - UX Design. in grote lijnen het concept weer te geven en allerlei functies erbij bedenken dat mogelijk is om het ontwerp probleem op te lossen. 
 - low-fi prototype testen. UX design testen bij de doelgroep om alle waarnemingen, inzichten, valkuilen te verwerken in een nieuwe UX Design totdat het duidelijk is.
