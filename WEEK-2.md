@@ -20,6 +20,43 @@ Op teamwiki heb ik een een schets gemaakt waarin deze begrippen visueel in kaart
  Ik heb gekozen voor workshop 3D printing, omdat ik uit allerlei technische forums heb gelezen dat 3D printing een grote invloed zal hebben in de toekomst. Er zijn al grote ontwikkelingen met 3D printen bezig op allerlei gebieden. Een goede voorbeeld is op medische gebied met het printen van een organische gedeelte van een mens. Zo was ik benieuwd naar wat 3D printen te bieden heeft. Hoe kan ik de verkregen informatie meenemen en een koppeling maken met dit project voor Unicom en Psychology? Dit wil ik in de komende weken gaan uitzoeken.
 
 # ANALYSEREN
+**Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
+
+Het is van belang om te weten wat voor cognitieve functies mensen beschikken, omdat de cultuur waarin mensen zijn opgegroeid verschillend zijn en hierdoor dingen anders aangeleerd krijgen. Voor de ene cultuur is het logisch om bijvoorbeeld op een wc te zitten, terwijl iemand in een ander cultuur heeft geleerd om op een wc te staan.
+
+**Is er een analogie met User Interface Design?**
+
+Voor een ontwerper is het dus belangrijk om in alle opzichten rekening te houden met de cognitieve functies die mensen beschikken. Hierbij hebben ontwerpers natuurlijk een doelgroep gekozen waarop ze richten en de prototype te testen bij dit doelgroep. Als een ontwerper bijvoorbeeld een UX Design moet ontwerpen voor een website, zal diegene rekening moeten houden met de meestvoorkomende gedrag en logica van een gebruiker. 
+
+**Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD?**
+ - Research fase. Om doelgroep beter te leren kennen en inzichten te verzamelen om te starten met ontwerpfase.
+- Concepting. Ideeën verzamelen om een ontwerp probleem op te lossen.
+- UX Design. in grote lijnen het concept weer te geven en allerlei functies erbij bedenken dat mogelijk is om het ontwerp probleem op te lossen. 
+- low-fi prototype testen. UX design testen bij de doelgroep om alle waarnemingen, inzichten, valkuilen te verwerken in een nieuwe UX Design totdat het duidelijk is.
+- Visual Design. Hierin worden emoties opgewekt door het product in een uitgewerkte versie te zien en het duidelijker kan zijn voor de gebruiker wat de bedoeling is(kleurgebruik etc). Dit wordt natuurlijk ook getest bij de doelgroep. 
+- Prototype in details uitwerken. Uiteindelijke product wordt uitgewerkt na vele testrondes bij de doelgroep en hierbij nog voor het laatst getest(technische kant).
+
+**Hoe verhoudt cognitie zicht tot zoiets als Product Design.**
+
+Voor Product Design is het belangrijk om alles tot in detail uit te werken voor een gebruiker zodat ze weten hoe een bepaald product werkt. Niet alle culturen hebben hetzelfde cognitieve zicht. Voor sommige mensen is het dus logisch om op een wc te zitten, terwijl iemand anders uit een cultuur waarbij ze geen wc(het product) gebruiken, vraagtekens zullen wekken.
+
+**Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**
+
+Ieder individu/gebruiker heeft een eigen beeld hoe zij de wereld zien en komt van een bepaald achtergrond. Dit betekent dat iedereen anders is opgesteld, waardoor we tijdens het ontwerpen voor een product of een interactief systeem hierbij rekening moeten houden. 
+
+**Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?**
+
+Eigenlijk niet, omdat we al weten wat we waarnemen als we het product/element al ziet. Het is voor een mens al een gewoonte geworden zodra zij het product zien staan en weten dus al wat voor functie het heeft zonder uit te leggen. 
+
+**Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**
+ 
+Een rode button betekent meestal dat iets gaat verwijderen. Dit inzicht zit al namelijk in ons brein geprint, omdat we vanaf kleins dit al aangeleerd krijgen. Dus als we in een app of website een rode  kleur button zien, weten wij gelijk al dat een element kan verwijderen. 
+
+**Wat is de relatie tussen Human-Centered-Design en Semiotiek?**
+
+Human Centered Design betekent dat je een product beter gaat maken doordat men een waarde en betekenis eraan hecht. Semiotiek is gerelateerd aan symbolen en tekens, waardoor onze hersenen goed kunnen associeren zonder moeite verbanden te leggen tussen verschillende aspecten. Hierdoor kunnen ontwerpers een beter product ontwerpen, doordat het makkelijker te begrijpen is en dus sneller wordt geaccepteerd. 
+
+Helaas hebben wij als team _**geen stroop-taak experiment**_ kunnen uitvoeren, maar ik had vorig jaar het vak Design Psychology gevolgd en zo’n experiment uitgevoerd. Hierbij kan ik meer vertellen over wat ik toen had gedaan. Ik had toen een kaartspel gemaakt waarbij ik bijvoorbeeld op een kaart een rode appel had getekend en op een ander kaart het woord ‘appel’ geschreven in het paars. Zo had ik nog een paar combinaties gemaakt en liet een ander persoon zo snel mogelijk de juiste combinatie te maken. Hieruit zag ik dat de testpersoon al direct naar een woord ging zoeken die ook rood was net als de plaatje die ik liet zien. Het brein maakt dus al vanzelf een combinatie met de plaatje die ze eerst zien. Door dit experiment uit te voeren, had ik geleerd dat het brein vanzelf ‘logische’ redeneringen gaat maken zonder dat diegene het doorheeft. De kleur groen kan dus voor duurzaamheid en milieu betekenen, omdat iemand ooit die combinatie heeft gemaakt en als het ware in onze brein heeft ‘geprogrammeerd’. Het heeft ook een betekenis dat iets is goedgekeurd. Dit betekent dus voor ontwerpers dat wij in dit opzichte moet rekening houden met elementen waarbij mensen al logisch vinden en het ervan uit gaan dat het zo is. Om verkeerde interpretaties te voorkomen in een ontwerp, zullen ontwerpers hiermee rekening moeten houden. 
 
 # ONTWERPEN
 
