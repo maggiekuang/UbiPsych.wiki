@@ -163,3 +163,5 @@ muziek afspelen als op een gestelde tijd voor een student.
 - Geluid maken —> horen
 - Licht afgeven —> zien 
 - Rijden —> voelen (bv. honger gevoel is weg)
+
+Voor week 1 heb ik alle vier fases verwerkt in teamwiki en uitgebreid geschreven wat we hebben gedaan. 
