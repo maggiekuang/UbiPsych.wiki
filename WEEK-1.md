@@ -40,37 +40,38 @@ Q Edison functioneert beter op hetzelfde materiaal, zoals houten ondergrond en a
 Het was de bedoeling mijn team de experiment zouden filmen om theorie te beoefenen. Hierbij was heb ik de initiatief genomen om dit experiment te filmen en vervolgens te editen. Uiteindelijk heb ik, zoals je hierboven de video ziet, geuploadt op youtube. 
 Nadat ik met mijn team de eerste gecontroleerde experiment hebben uitgevoerd, was het duidelijker geworden hoe de theorie werkt in het praktijk. Als je iets wil testen, zal in de gecontroleerd experiment dus een enkel variabel zijn en de rest constant, zodat je verschillende elementen kan gebruiken om te kijken of het invloed zal hebben op de geteste object.
 
-individueel: een backbone voor het opstellen van een gecontroleer experiment, zoals vermeld in appendix C van de modulewijzer. Zet in je persoonlijke wiki
 
 # ANALYSEREN
 Tijdens de les van ‘Analyseren’ hebben we aantal aspecten klassikaal doorgenomen wat de menselijke maat is en hoe dit van toepassing kan zijn op een object en omgekeerd. Hierbij heeft Rolf een aantal voorbeelden gegeven, bijvoorbeeld hoe men op een bepaalde geluid reageert, hoe men kleuren waarnemen enzovoort. Hoe mensen kleuren waarnemen, lopen nauw samen met de betekenis van de kleur waarbij we al vanzelfsprekend lijken. Een goede voorbeeld is de kleur rood, dat betekent gelijk al dat er iets fout is of iets dat urgent is(brandblusser); een brandblusser gebruik je alleen bij noodgevallen. Rofl had ook een geluidsfragment laten horen met een hoge toon/piep om aan studenten laten horen of wij het horen. Naarmate je ouder wordt, zal je gehoor achteruit gaan met het opvangen van hoge tonen. Nadat er gezamenlijk de theorie hebben besproken, was de bedoeling om weer naar je team te gaan en ieder teamlid vijf aspecten beschrijven waarin menselijke maat niet van toepassing en vijf die wel van toepassing van op Q Edison. Door eerst individueel te brainstormen, konden we daarna in een gezamenlijke sessie bepalen welke aspect wij willen inzetten in de volgende cyclus.  Hieronder zie je de lijst van aspecten die wel en niet van toepassing zijn: 
 
 Niet van toepassing
-1. emoties waarnemen
-2. gevaarherkenning
-3. zich anticiperen in situatie
-4. besef van realiteit
-5. richtingsgevoel
+- emoties waarnemen
+- gevaarherkenning
+- zich anticiperen in situatie
+- besef van realiteit
+- richtingsgevoel
 
 Wel van toepassing
-1. Communiceren
-2. aanraken van objecten
-3. route volgen
-4. uitwijken
-5. geheugen
+- Communiceren
+- aanraken van objecten
+- route volgen
+- uitwijken
+- geheugen
 
 Door samen te bespreken met mijn teamleden, hebben wij besloten om op perceptie(waarnemen) te richten. We probeerden al een stap verder te denken wat voor problemen in een studentenleven voorkomt en iedereen was er mee eens dat concentratie gedurende opleiding de grootste drempel is - dit spreken we overigens uit ervaring. Hierdoor hebben we samen besproken en willen erachter komen hoe wij een concentratiecyclus van een student kan meten en het registreren door middel van sensorische input. Maar we moeten eerst weten wat voor gedrag studenten vertonen als ze niet meer kunnen concentreren en wanneer het wel lukt. 
 
 Op dit manier is het mogelijk om iets te bouwen waarbij de apparaat kan leren door concentratiecyclus te meten en te registreren om voor volgend keer te onthouden wat het gedrag is van een student. De gewaarwording hiervan is dat een student voor het eerst iets beleef waaraan diegene aan zijn of haar concentratieproblemen kan werken.
 Wat is het verschil tussen gewaarwording en perceptie?  Gewaarwording is iets voor het eerst beleven waarbij je nooit meer hetzelfde kan meemaken. Bijvoorbeeld je gaat voor het eerst autorijles nemen. Je bent natuurlijk erg zenuwachtig omdat je het nooit hebt ervaren. Na de eerste keer weet je al ongeveer hoe je moet functioneren en je emoties controleren. Perceptie is het simpelweg waarnemen van iets. 
 
-Om de toepasbaarheid van menselijke maat op Q Edison uit te beelden, heeft een van mijn teamleden het gefilmd en was het aan mij de taak om dit in elkaar te zetten en uploaden op youtube. Zie video: 
-[Toepasbaarheid van menselijk maat op Q Edison](https://www.youtube.com/watch?v=QOdhzFiSRfc&feature=youtu.be)
+Om de toepasbaarheid van menselijke maat op Q Edison uit te beelden, heeft een van mijn teamleden het gefilmd en was het aan mij de taak om dit in elkaar te zetten en uploaden op youtube. 
+
+Zie video: [Toepasbaarheid van menselijk maat op Q Edison](https://www.youtube.com/watch?v=QOdhzFiSRfc&feature=youtu.be)
+
 In de video zie je dat iemand de deur open doet, maar Q Edison kan geen gevaar herkennen en zich anticiperen in een situatie, terwijl een persoon wel kan. Zij wacht totdat de deur open is en past zich aan in de situatie. 
 
 
 # ONTWERPEN
-Voor dit gedeelte hebben we eerst individueel gebrainstormd over de problematische overgangen in een studentenleven. Hierbij heb ik 20 problematische overgangen bedacht:
+Voor dit gedeelte hebben we eerst individueel gebrainstormd over de problematische overgangen in een studentenleven. Hierbij heb ik **20 problematische overgangen** bedacht:
 - slaap tekort, uitgerust zijn
 - ongezond eten, gezond eten
 - gestructureerd werken, ongestructureerd werken
@@ -92,7 +93,7 @@ Voor dit gedeelte hebben we eerst individueel gebrainstormd over de problematisc
 - geïnspireerd zijn, inspiratieloos
 - budget bewust zijn, volop uitgeven
 
-Daarna hebben we gezamenlijk besproken wat voor overgangen belangrijk zijn in een studentenleven. Elk teamlid heeft hun problematische overgangen opgenoemd en gediscussieerd wat de meest voorkomend probleem is voor een student. Zo hebben we gezamenlijk gekozen voor ‘Niets doen aan huiswerk - Huiswerk gedaan hebben’ als een problematische overgang. Veel studenten hebben last van concentratieproblemen, waardoor ze meestal eindigen met niets doen aan hun huiswerk. Dit zorgt ervoor dat ze uiteindelijk te laat zijn met het opleveren van een deadline of achterstand lopen voor een vak(ken). Niet alleen tijdens de opleiding, maar ook later in het bedrijfsleven zullen mensen nog last hebben van concentratieproblemen. Daarom ging onze keuze naar dit onderwerp. Daarna heeft ieder teamlid weer 20 vragen bedacht die we aan de doelgroep kunnen stellen om hun gedrag te analyseren en in kaart te brengen:
+Daarna hebben we gezamenlijk besproken wat voor overgangen belangrijk zijn in een studentenleven. Elk teamlid heeft hun problematische overgangen opgenoemd en gediscussieerd wat de meest voorkomend probleem is voor een student. Zo hebben we gezamenlijk gekozen voor ‘Niets doen aan huiswerk - Huiswerk gedaan hebben’ als een problematische overgang. Veel studenten hebben last van concentratieproblemen, waardoor ze meestal eindigen met niets doen aan hun huiswerk. Dit zorgt ervoor dat ze uiteindelijk te laat zijn met het opleveren van een deadline of achterstand lopen voor een vak(ken). Niet alleen tijdens de opleiding, maar ook later in het bedrijfsleven zullen mensen nog last hebben van concentratieproblemen. Daarom ging onze keuze naar dit onderwerp. Daarna heeft ieder teamlid weer **20 vragen** bedacht die we aan de **doelgroep** kunnen stellen om hun gedrag te analyseren en in kaart te brengen:
 
 **Niets doen aan huiswerk - Huiswerk gedaan hebben**
 - Hoe ga jij om met de taken in een project (teamverband)?
