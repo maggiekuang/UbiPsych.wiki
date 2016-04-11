@@ -33,10 +33,6 @@ _Licht_ - De studenten vonden het fijner om met een feller beeldscherm te werken
 
 Voor dit experiment hadden wij nog geen producten getest, maar meer het gedrag van een student in een verschillende werkomstandigheden om erachter te komen wat het fijnste is. De resultaten hadden wij meegenomen in een brainstormsessie om een concept te bedenken hoe we de concentratieproblemen van studenten kunnen oplossen. De reliability van dit experiment is dat bij beide testpersonen hetzelfde ervaart dat ze beter kunnen werken met een warmer temperatuur (zonder jas), omdat dit een ontspannend gevoel opwekt. Hierdoor kunnen ze beide beter omgaan met werkdruk. Dat geldt hetzelfde met geluid en licht. Doordat de resultaten constant zijn en de verwachtingen van ons, na 2 tot 3 keer testen, hetzelfde uit zullen komen. Validiteit van dit experiment meet dus ook wat het hoort te meten, want de omstandigheden zullen grote invloed hebben op het studiegedrag.
 
-Brainstormsessie
-![Brainstormsessie](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/12717341_1131620293515912_4111783250482694683_n.jpg?oh=16946506d338427ef13f88820a5ffaf3&oe=57BD32F2)
-
-
 # ANALYSEREN
 
 # ONTWERPEN
