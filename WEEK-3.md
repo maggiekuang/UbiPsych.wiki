@@ -31,6 +31,7 @@ _Geluid_ - De student gaf aan het fijner te vinden om met muziek in te werken, o
 
 _Licht_ - De studenten vonden het fijner om met een feller beeldscherm te werken. De lage felheid was afleidend, omdat de student beter zijn best moest doen om te zien wat er op het beeldscherm stond. Ook werd de student sneller afgeleid, omdat een lagere felheid zorgde dat de focus op het beeldscherm minder was.
 
+Voor dit experiment hadden wij nog geen producten getest, maar meer het gedrag van een student in een verschillende werkomstandigheden om erachter te komen wat het fijnste is. De resultaten hadden wij meegenomen in een brainstormsessie om een concept te bedenken hoe we de concentratieproblemen van studenten kunnen oplossen. De reliability van dit experiment is dat bij beide testpersonen hetzelfde ervaart dat ze beter kunnen werken met een warmer temperatuur (zonder jas), omdat dit een ontspannend gevoel opwekt. Hierdoor kunnen ze beide beter omgaan met werkdruk. Dat geldt hetzelfde met geluid en licht. Doordat de resultaten constant zijn en de verwachtingen van ons, na 2 tot 3 keer testen, hetzelfde uit zullen komen. Validiteit van dit experiment meet dus ook wat het hoort te meten, want de omstandigheden zullen grote invloed hebben op het studiegedrag.
 
 # ANALYSEREN
 
