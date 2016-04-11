@@ -77,3 +77,18 @@ Foto stroomdiagram:
 
 
 # PROTOTYPE
+Dit gedeelte is grotendeels te vinden op teamwiki. Doordat ik de verslaglegging heb gemaakt op teamblog, zal hetzelfde antwoorden op mijn persoonlijke wiki bevinden. Overigens is iedereen uit mijn team mee eens over wanneer wij een Q Edison willen gebruiken en wanneer een Arduino beter uitkomt. 
+
+**Overeenkomsten Q Edison en Arduino:**
+- progammeren via laptop
+- intern geheugen om info te onthouden(programma’s)
+- je kan van alles bouwen
+
+**Verschillen Q Edison en Arduino:**
+- Q Edison is eenvoudiger qua gebruik (plaatjes plaatsen), arduino ingewikkelder doordat je via javascript moet programmeren.
+- Bij arduino heb je altijd andere onderdelen nodig om te laten werken, terwijl Q Edison al aantal functies beschikt.
+- Q Edison is beperkt met aantal sensoren, terwijl je met arduino sensoren kan uitbreiden
+
+**In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?**
+
+Uit onze ervaringen met Q Edison en de voorkennis die wij hebben gekregen tijdens het gebruiken van dit object, zullen we dit gebruiken voor makkelijke en snelle testresultaten doordat dit makkelijk te programmeren is. Daarnaast beschikt het apparaat al aantal functies, zoals ledlampjes en sensoren. Bovendien heeft Q Edison een beperkt aantal sensoren, waardoor het gebruik eenvoudiger is. Voor een iets ingewikkelder prototype zullen we toch voor een Arduino gaan, omdat het mogelijk is om losse elementen te kopen voor Arduino (wat bij Q Edison mist). Hierbij kan je de prototype uitbreiden en talloze keuze hebt aan sensoren etc.
