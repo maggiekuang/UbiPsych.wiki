@@ -36,5 +36,12 @@ Voor dit experiment hadden wij nog geen producten getest, maar meer het gedrag v
 # ANALYSEREN
 
 # ONTWERPEN
+**Vraag: Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept**.
+
+**Pepper by Aldebaran**
+
+Pepper is een robot dat is ontworpen voor gezelschap. Tijdens interactie zal Pepper gezichtsuitdrukkingen, lichaamstaal en verbale signalen analyseren. Dit robot reageert in een natuurlijke manier terug door gewoonweg een gesprek aan te gaan net als bij mensen. Het is eigenlijk gemaakt voor Softbank Mobile’s retail stores in Japan, maar Aldebaran heeft ook Pepper in huisbasis geplaatst. 
+
+Pepper is eigenlijk een ‘vriend(in)’ in jouw huis, dus je kan ook zeggen het een personal assistent is in het huis. Dit kunnen wij ook gebruiken voor tijdens het huiswerk maken of wanneer de student niet meer kan concentreren en op een spelende wijze de concentratie cyclus activeren(energizer).  Het is mogelijk om de robot om te toveren naar jouw studiemaatje doordat het object iemand kan analyseren wat diegene aan het doen is. Op dit manier wordt het product volledig aangepast bij de gebruiker. Hij kan weten wanneer je geen concentratie meer hebt en hierbij uitnodigen om een spel te spelen om even te relaxen, zodat je later weer aan de slag kan gaan. Naarmate je steeds langer met Pepper omgaat, kan hij door de opgeslagen informatie weten wanneer je geen concentratie meer hebt en hierop inspelen. Doordat Pepper alles kan analyseren van de gebruiker, kan hij ook aan gezichtsuitdrukkingen zien als de gebruiker vastloopt met bepaalde taken en hierop uitnodig of zelfs als een assistent de oplossing vinden voor de gebruiker. Daarnaast is het mogelijk om alle afleidingen uit te schakelen, als Pepper weet dat je op youtube of Facebook zit. Hierdoor is de gebruiker gefocust op de taak die hij moet afronden.
 
 # PROTOTYPE
