@@ -60,5 +60,20 @@ Human Centered Design betekent dat je een product beter gaat maken doordat men e
 Helaas hebben wij als team _**geen stroop-taak experiment**_ kunnen uitvoeren, maar ik had vorig jaar het vak Design Psychology gevolgd en zo’n experiment uitgevoerd. Hierbij kan ik meer vertellen over wat ik toen had gedaan. Ik had toen een kaartspel gemaakt waarbij ik bijvoorbeeld op een kaart een rode appel had getekend en op een ander kaart het woord ‘appel’ geschreven in het paars. Zo had ik nog een paar combinaties gemaakt en liet een ander persoon zo snel mogelijk de juiste combinatie te maken. Hieruit zag ik dat de testpersoon al direct naar een woord ging zoeken die ook rood was net als de plaatje die ik liet zien. Het brein maakt dus al vanzelf een combinatie met de plaatje die ze eerst zien. Door dit experiment uit te voeren, had ik geleerd dat het brein vanzelf ‘logische’ redeneringen gaat maken zonder dat diegene het doorheeft. De kleur groen kan dus voor duurzaamheid en milieu betekenen, omdat iemand ooit die combinatie heeft gemaakt en als het ware in onze brein heeft ‘geprogrammeerd’. Het heeft ook een betekenis dat iets is goedgekeurd. Dit betekent dus voor ontwerpers dat wij in dit opzichte moet rekening houden met elementen waarbij mensen al logisch vinden en het ervan uit gaan dat het zo is. Om verkeerde interpretaties te voorkomen in een ontwerp, zullen ontwerpers hiermee rekening moeten houden. 
 
 # ONTWERPEN
+In dit les heeft ieder teamlid weer een eigen stroomdiagram gemaakt met een beginsituatie en doelsituatie. Hieronder heb ik eerst deze situatie beschreven: 
+
+**Beginsituatie**: Een student die huiswerk heeft en ongemotiveerd raakt aan het einde van zijn spanningsboog. 
+
+**Doelsituatie**: Je wilt de student aan het einde van zijn spanningsboog opnieuw energizen om weer hetzelfde taak te hervatten. 
+
+Foto stroomdiagram: 
+![Stroomdiagram Maggie](https://scontent-amt2-1.xx.fbcdn.net/hphotos-xta1/v/t1.0-9/13001297_1171071032904171_3535692493930111555_n.jpg?oh=165a8d017e73f9f51c6211d0776334c1&oe=57857B5D) 
+
+**Aanname**:
+- zit aan einde van zijn/haar spanningsboog en raakt ongemotiveerd; afleiding zoeken door naar buiten te gaan en afspreken met vrienden. Hierdoor laat hij/zij het huiswerk zitten.
+- gaat afleiding zoeken door een energizer uit te voeren. Hierdoor krijgt hij/zij weer motivatie en gaat verder met zijn huiswerk. 
+
+**Testomschrijving**: Bij de test wordt een student geobserveerd om te kijken wat voor gedrag diegene toont nadat hij op het einde zit van zijn spanningsboog.
+
 
 # PROTOTYPE
