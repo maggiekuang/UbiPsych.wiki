@@ -19,6 +19,8 @@ Op teamwiki heb ik een een schets gemaakt waarin deze begrippen visueel in kaart
 
  Ik heb gekozen voor workshop 3D printing, omdat ik uit allerlei technische forums heb gelezen dat 3D printing een grote invloed zal hebben in de toekomst. Er zijn al grote ontwikkelingen met 3D printen bezig op allerlei gebieden. Een goede voorbeeld is op medische gebied met het printen van een organische gedeelte van een mens. Zo was ik benieuwd naar wat 3D printen te bieden heeft. Hoe kan ik de verkregen informatie meenemen en een koppeling maken met dit project voor Unicom en Psychology? Dit wil ik in de komende weken gaan uitzoeken.
 
+Daarna had ik samen met mijn team een brainstormsessie gehouden en hebben besloten om op een energizer te richten om een student te laten ontspannen. Hierbij had ik vooral gekeken in wat voor situatie een student kan zitten als hij of zij aan het einde van zijn spanningsboog zit. Zo heb ik leren plannen, inspiratie opdoen opgeschreven. Op dit manier kunnen we op een cool concept komen dat het product/prototype kan helpen om inspiratie op te doen wanneer een student inspiratieloos is. 
+
 # ANALYSEREN
 **Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
 
