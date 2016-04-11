@@ -34,7 +34,7 @@ _Licht_ - De studenten vonden het fijner om met een feller beeldscherm te werken
 Voor dit experiment hadden wij nog geen producten getest, maar meer het gedrag van een student in een verschillende werkomstandigheden om erachter te komen wat het fijnste is. De resultaten hadden wij meegenomen in een brainstormsessie om een concept te bedenken hoe we de concentratieproblemen van studenten kunnen oplossen. De reliability van dit experiment is dat bij beide testpersonen hetzelfde ervaart dat ze beter kunnen werken met een warmer temperatuur (zonder jas), omdat dit een ontspannend gevoel opwekt. Hierdoor kunnen ze beide beter omgaan met werkdruk. Dat geldt hetzelfde met geluid en licht. Doordat de resultaten constant zijn en de verwachtingen van ons, na 2 tot 3 keer testen, hetzelfde uit zullen komen. Validiteit van dit experiment meet dus ook wat het hoort te meten, want de omstandigheden zullen grote invloed hebben op het studiegedrag.
 
 # ANALYSEREN
-**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? **
+**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie?**
 
 Het is belangrijk om kennis te hebben over de functies van "menselijke" communicatie omdat wij als ontwerper CMD moeten ontwerpen tussen interactie van een apparaat en mens. Het is aan ons de taak om ervoor te zorgen dat deze communicatie goed verloopt en dat een individu de informatie kan verwerken dat vanuit de apparaat komt en het aansturen. Als dat niet zo was, kunnen wij geen correcte interactie ontwerpen tussen een mens en apparaat. 
 
